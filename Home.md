@@ -1,10 +1,7 @@
 Welcome to the Final-Devtools-Apisorn-62070218 wiki!
 
-**BRANCH MAIN**
--BACHEND
--FRONTEND
--DATABASE
-
+## Branch
+- `main` - When staging features that ready to be deployed on the production.
 <commit message> ...Refer To...
 ```
 - `feature` - Use when some feature is created.
